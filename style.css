@@ -8,6 +8,7 @@ p, li { color: #c4c8cf; }
 a { color: #7cc4a4; }
 nav { margin-bottom: 32px; font-size: 15px; }
 nav a { margin-right: 16px; }
+.store { display: inline-block; margin-top: 12px; padding: 12px 22px; border-radius: 12px; background: #10b981; color: #0f1115; font-weight: 700; text-decoration: none; }
 hr { border: 0; border-top: 1px solid #2a2e35; margin: 40px 0; }
 details { border-bottom: 1px solid #2a2e35; padding: 10px 0; }
 summary { cursor: pointer; }
